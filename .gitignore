@@ -1,0 +1,8 @@
+# Rust のビルド成果物
+/target
+
+# QEMU 起動用に生成する ESP（BOOTX64.EFI のコピーと OVMF が作る NvVars）
+/mnt
+
+# macOS
+.DS_Store
